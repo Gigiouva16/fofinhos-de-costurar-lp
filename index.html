@@ -136,6 +136,20 @@ h1 .hl{background:linear-gradient(transparent 62%,var(--mostarda-bg) 62%);paddin
 .chips .n{font-size:.78rem;font-weight:900;color:#fff;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;flex:none}
 .l1 .n{background:var(--terra)} .l2 .n{background:var(--salvia)} .l3 .n{background:#C08A1E}
 .level-note{text-align:center;color:var(--cacau-soft);font-weight:700;font-size:.95rem;margin-top:26px}
+/* lista dos 50 recolhível */
+.collection-toggle{background:transparent;border:0;padding:0}
+.collection-toggle>summary{max-width:620px;margin:0 auto;background:#fff;border:2px solid var(--terra);color:var(--terra-d);border-radius:999px;padding:16px 30px;font-size:1.06rem;justify-content:center;gap:12px;box-shadow:0 5px 0 #F3CDB2;min-height:58px;text-align:center}
+.collection-toggle>summary:hover{background:#FBE3D8}
+.collection-toggle>summary:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
+.collection-toggle>summary::after{display:none}
+.collection-toggle .chev{flex:none;width:30px;height:30px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-size:1rem;line-height:1;transition:transform .25s}
+.collection-toggle[open] .chev{transform:rotate(180deg)}
+.collection-toggle .label-close{display:none}
+.collection-toggle[open] .label-open{display:none}
+.collection-toggle[open] .label-close{display:inline}
+.collection-hint{text-align:center;color:var(--cacau-soft);font-weight:700;font-size:.92rem;margin:0 auto 16px;max-width:620px}
+.collection-body{margin-top:30px}
+@media(prefers-reduced-motion:reduce){.collection-toggle .chev{transition:none}}
 
 /* receives */
 .recv-grid{display:grid;gap:36px;align-items:start}
@@ -411,6 +425,10 @@ footer b{color:var(--creme);font-family:Lora,serif}
     </div>
     </div>
 
+    <p class="collection-hint">17 Primeiros Pontos + 23 Ganhando Confiança + 10 Pequenos Desafios</p>
+    <details class="collection-toggle">
+      <summary><span class="label-open">Confira os nomes dos 50 bichinhos</span><span class="label-close">Fechar a lista dos 50 bichinhos</span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="collection-body">
     <div class="level l1">
       <div class="level-head"><h3>Primeiros Pontos</h3><span class="count">17 moldes</span></div>
       <p>Para a primeira tarde de costura: formas simples, poucos apêndices e o passo a passo mais guiado do bundle. É por aqui que a gente recomenda começar — pelo Urso Bento.</p>
@@ -459,6 +477,8 @@ footer b{color:var(--creme);font-family:Lora,serif}
     </div>
 
     <p class="level-note">Designs 100% originais, sem personagens famosos. Tempo estimado por peça: de 45 minutos a 2 horas, conforme o nível e a sua experiência.</p>
+      </div>
+    </details>
   </div>
 </section>
 

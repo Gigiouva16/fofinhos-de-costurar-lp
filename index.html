@@ -107,7 +107,7 @@ section{padding:56px 0}
 .hero-assurance span{color:var(--cacau-soft);font-size:.92rem;font-weight:700;line-height:1.4}
 .price-assurance{display:flex;gap:9px;align-items:center;justify-content:center;margin-top:18px;font-weight:900;color:var(--salvia-d);position:relative}
 .price-assurance svg{width:22px;height:22px;flex:none}
-.per-molde{font-weight:800;color:var(--salvia-d);margin:-16px 0 22px;position:relative}
+.per-molde{font-weight:800;color:var(--salvia-d);margin:20px 0 22px;position:relative}
 .per-molde strong{color:var(--terra-d)}
 
 /* hero */
@@ -237,9 +237,16 @@ h1 .hl{background:linear-gradient(transparent 62%,var(--mostarda-bg) 62%);paddin
 .price-box .sub{color:#5D4636;font-weight:600}
 .includes{list-style:none;text-align:left;margin:26px auto;padding:0;max-width:420px;display:grid;gap:10px;font-weight:700;position:relative}
 .includes li{display:flex;gap:11px;align-items:flex-start}
-.price-big{font-family:Lora,serif;font-size:3.6rem;font-weight:700;color:var(--terra-d);line-height:1;margin:8px 0 4px}
-.price-big small{font-size:1.3rem}
-.price-once{font-weight:800;color:var(--cacau-soft);margin-bottom:26px}
+.price-highlight{position:relative;z-index:1;background:linear-gradient(160deg,#44663F,#33502F);color:#fff;border-radius:20px;padding:30px 22px 26px;margin:6px auto 4px;max-width:480px;box-shadow:0 14px 30px rgba(51,80,47,.35)}
+.price-highlight::before{content:"";position:absolute;inset:8px;border:2.5px dashed rgba(255,255,255,.45);border-radius:14px;pointer-events:none}
+.off-badge{position:absolute;top:-16px;right:16px;background:var(--mostarda);color:var(--cacau);font-weight:900;font-size:1.05rem;letter-spacing:.02em;padding:8px 16px;border-radius:999px;border:2px dashed rgba(74,52,40,.55);outline:2px solid var(--mostarda);transform:rotate(5deg);box-shadow:0 6px 16px rgba(74,52,40,.25);z-index:2}
+.price-from{font-size:1.25rem;font-weight:800;color:#DCE8D4;position:relative}
+.price-from s{text-decoration:line-through;text-decoration-color:#FF9E7A;text-decoration-thickness:3px;font-family:Lora,serif;font-size:1.55rem;color:#fff}
+.price-now{position:relative;line-height:1;margin:6px 0 10px}
+.price-now .por{display:block;font-size:.95rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:4px}
+.price-now .value{font-family:Lora,serif;font-size:clamp(4.4rem,16vw,5.6rem);font-weight:700;color:#F7C65C;line-height:1}
+.price-now .value small{font-size:.42em;font-weight:700}
+.price-once{font-weight:900;color:#EAF1E4;font-size:1.02rem;position:relative}
 .guarantee{max-width:640px;margin:26px auto 0;text-align:center;color:#E8D8C4;font-size:.98rem}
 .guarantee b{color:var(--mostarda)}
 
@@ -765,8 +772,12 @@ footer .ph{background:transparent;border-color:var(--mostarda);color:var(--mosta
         <li><span class="tick">✓</span> Licença comercial artesanal incluída</li>
         <li><span class="tick">✓</span> Bônus: precificação, etiquetas e checklist (6 páginas)</li>
       </ul>
-      <p class="price-big"><small>R$</small> 27</p>
-      <p class="price-once">pagamento único · acesso ao PDF após a compra</p>
+      <div class="price-highlight">
+        <span class="off-badge">90% OFF</span>
+        <p class="price-from">De <s>R$&nbsp;270</s></p>
+        <p class="price-now"><span class="por">Por apenas</span><span class="value"><small>R$</small>&nbsp;27</span></p>
+        <p class="price-once">pagamento único · acesso imediato ao PDF</p>
+      </div>
       <p class="per-molde">Só <strong>R$&nbsp;0,54 por molde</strong> — os 50 moldes completos, com licença incluída</p>
       <p class="price-anchor">Uma peça artesanal desse tamanho costuma ser vendida por <strong>R$&nbsp;35 a R$&nbsp;70</strong> nos marketplaces — a primeira venda já paga o material.</p>
       <a class="cta" data-checkout href="https://pay.cakto.com.br/6uovr6r" aria-label="Comprar os 50 moldes por 27 reais">Quero começar pelo Urso Bento</a>
